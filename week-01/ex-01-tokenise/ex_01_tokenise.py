@@ -41,16 +41,21 @@ TOKENIZER_B = "bert-base-uncased"    # the "newer-ish" one (different family)
 
 # ---- the two paragraphs (you may replace with your own) --------------------
 PARAGRAPH_EN = (
-    "A large language model reads text as tokens, not words. The number of "
-    "tokens — not the number of words — is what you are billed for and what "
-    "must fit in the context window."
+    "As language models grow larger, they sometimes show emergent capabilities: "
+    "skills such as multi-step reasoning or translation that nobody trained "
+    "them for explicitly. Alignment is the effort to make sure those "
+    "capabilities serve human intentions, so that the model is helpful, honest "
+    "and harmless even in situations its developers never anticipated."
 )
 # Same paragraph, in your language. The default is Spanish; replace it with
 # YOUR language for the exercise.
 PARAGRAPH_MINE = (
-    "Un gran modelo de lenguaje lee el texto como tokens, no como palabras. "
-    "El número de tokens — no el de palabras — es lo que se te factura y lo "
-    "que tiene que caber en la ventana de contexto."
+    "A medida que los modelos de lenguaje crecen, a veces muestran capacidades "
+    "emergentes: habilidades como el razonamiento en varios pasos o la "
+    "traducción para las que nadie los entrenó explícitamente. El alineamiento "
+    "es el esfuerzo por garantizar que esas capacidades sirvan a las "
+    "intenciones humanas, de modo que el modelo sea útil, honesto e inofensivo "
+    "incluso en situaciones que sus desarrolladores nunca anticiparon."
 )
 
 # ---- four code-ish inputs for the tokenizer comparison ---------------------

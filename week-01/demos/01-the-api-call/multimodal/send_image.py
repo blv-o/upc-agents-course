@@ -68,3 +68,4 @@ resp = client.chat.completions.create(
 
 print(resp.choices[0].message.content)
 print("\nusage:", resp.usage)
+print("\n", resp)
