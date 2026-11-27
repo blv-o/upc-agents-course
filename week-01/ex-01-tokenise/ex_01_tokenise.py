@@ -36,10 +36,14 @@ Good "old vs newer" contrast pairs, all ungated:
 from __future__ import annotations
 
 # ---- the two tokenizers to compare -----------------------------------------
-TOKENIZER_A = "gpt2"                 # the "older" one
-TOKENIZER_B = "bert-base-uncased"    # the "newer-ish" one (different family)
+# TOKENIZER_A = "gpt2"
+# TOKENIZER_B = "bert-base-multilingual-uncased"
+
+TOKENIZER_A = "openai/privacy-filter"            
+TOKENIZER_B = "microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank"
 
 # ---- the two paragraphs (you may replace with your own) --------------------
+
 PARAGRAPH_EN = (
     "As language models grow larger, they sometimes show emergent capabilities: "
     "skills such as multi-step reasoning or translation that nobody trained "
