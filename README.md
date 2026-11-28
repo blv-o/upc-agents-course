@@ -1,6 +1,6 @@
-# UPC course about Transformers, LLMs, RAG and Agents From Theory to Production
+# UPC - Transformers, LLMs, RAG and Agents From Theory to Production
 
-Cloned and modified repository from **Marc Alier i Forment** (https://github.com/granludo/ludo-engsoft.git) to complete the UPC agents course.
+Cloned and modified repository from **Marc Alier i Forment** (https://github.com/granludo/ludo-engsoft.git) to complete the UPC course.
 
 ---
 
