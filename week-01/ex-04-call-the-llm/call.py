@@ -19,10 +19,10 @@ from dotenv import load_dotenv
 load_dotenv()  # pull OPENAI_ENDPOINT / OPENAI_API_KEY / MODEL from a local .env
 
 client = OpenAI(
-    base_url=os.environ.get("OPENAI_ENDPOINT", "http://localhost:11434/v1"),
-    api_key=os.environ.get("OPENAI_API_KEY", "ollama"),  # Ollama ignores the value
+    base_url=os.environ.get("OPENAI_ENDPOINT"),
+    api_key=os.environ.get("OPENAI_API_KEY"),
 )
-model = os.environ.get("MODEL", "ministral-3:8b")
+model = os.environ.get("MODEL")
 
 resp = client.chat.completions.create(
     model=model,
@@ -30,7 +30,7 @@ resp = client.chat.completions.create(
         {"role": "system", "content": "You are a terse assistant."},
         {"role": "user",   "content": "Say hello in one sentence."},
     ],
-    temperature=0.7,
+    temperature=0,
 )
 
 print(resp.choices[0].message.content)

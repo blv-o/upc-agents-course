@@ -26,6 +26,7 @@ call.sh              the same call, raw curl — no SDK       (runs on Ollama)
 
    ```bash
    cp .env.example .env    # the defaults point at your local Ollama
+   python3 -m venv .venv && source .venv/bin/activate
    pip install openai python-dotenv
    ```
 
