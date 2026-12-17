@@ -36,11 +36,11 @@ Good "old vs newer" contrast pairs, all ungated:
 from __future__ import annotations
 
 # ---- the two tokenizers to compare -----------------------------------------
-# TOKENIZER_A = "gpt2"
-# TOKENIZER_B = "bert-base-multilingual-uncased"
+TOKENIZER_A = "gpt2"
+TOKENIZER_B = "bert-base-multilingual-uncased"
 
-TOKENIZER_A = "openai/privacy-filter"            
-TOKENIZER_B = "microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank"
+# TOKENIZER_A = "openai/privacy-filter"            
+# TOKENIZER_B = "microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank"
 
 # ---- the two paragraphs (you may replace with your own) --------------------
 
@@ -68,6 +68,7 @@ CODE_SAMPLES = {
         "def add(a, b):\n"
         "    \"\"\"Return the sum.\"\"\"\n"
         "    return a + b\n"
+        #"    "
     ),
     "JSON blob": (
         '{"model": "gpt-4", "messages": [{"role": "user", '
